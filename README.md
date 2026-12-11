@@ -1,4 +1,11 @@
-# Autobudget
+# Autobudget (version 1, archived)
+
+> This is the first Autobudget, kept for reference and no longer developed. It's been replaced by **Autobudget 2**, a fresh start on Laravel for Go: https://github.com/Hudsonville-Digital-Foundry/autobudget
+>
+> What changed and why: version 1 asked for payroll first and opened on an empty dashboard, assumed every budget started the year fully funded, counted weekly bills once a month while counting weekly paychecks every week, and never stored the account balance. Autobudget 2 starts from the bills, spreads catch-up over the paychecks before each due date, keeps the math in one tested package, and checks against the real balance on payday. It can import an account from this version.
+>
+> This archive is released under the MIT license (see LICENSE), so you're free to take it and do what you want with it. Autobudget 2 is AGPL-3.0.
+
 
 A budgeting app built around the **two-account method** — split your paycheck into a bills account and a spending account so you always know exactly what you can spend.
 
